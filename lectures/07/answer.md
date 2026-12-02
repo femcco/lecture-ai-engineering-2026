@@ -16,11 +16,14 @@
 - STEP 5 のログイン前の API の結果（`curl` の 1 行目）：
 - STEP 5 の Lambda のログ（STEP 5 の手順 7 のコマンドで表示された行）：
 
-```text
-
-```
+  --filter-pattern '?"Using model" ?"Bedrock response" ?REPORT'
+2026-12-02T11:11:08.847000+00:00 2026/12/02/[$LATEST]806bff1bbe024ab3997551783a17154f Using model: us.amazon.nova-lite-v1:0
+2026-12-02T11:11:10.804000+00:00 2026/12/02/[$LATEST]806bff1bbe024ab3997551783a17154f Bedrock response: {"output": {"message": {"content": [{"text": "「Bedrock Chatbot」の「Bedrock」という言葉は、もともと英語で「基盤」や「根拠」を意味します。この場合、Chatbotの「基盤」や「根拠」を指しているのかもしれません。\n\n具体的には、以下の可能性があります：\n\n1. **基盤技術**:\n   - BedrockはChatbotの基盤技術やアルゴリズムを指す可能性があります。この基盤技術がChatbotの正確性や信頼性を確保するのに役立っているということです。\n\n2. **プラットフォーム**:\n   - BedrockはChatbotを構築するためのプラットフォームやフレームワークを指している可能性があります。開発者がChatbotを簡単に構築できるようにするための基盤を提供しています。\n\n3. **ブランド名**:\n   - BedrockはChatbotのブランド名や製品名として使用されている可能性もあります。特定の企業や製品がこの名前を使用して、その製品が強固で信頼できるものであることを示しているかもしれません。\n\n具体的な定義を知りたい場合は、Bedrock Chatbotを提供している企業や開発者の公式ドキュメントやウェブサイトを確認すると良いでしょう。"}], "role": "assistant"}}, "stopReason": "end_turn", "usage": {"inputTokens": 12, "outputTokens": 244, "totalTokens": 256, "cacheReadInputTokenCount": 0, "cacheWriteInputTokenCount": 0}}
+2026-12-02T11:11:10.809000+00:00 2026/12/02/[$LATEST]806bff1bbe024ab3997551783a17154f REPORT RequestId: 29a64a24-e330-4361-8b57-0aa5accc6318    Duration: 3770.23 ms Billed Duration: 4049 ms Memory Size: 128 MB     Max Memory Used: 90 MB  Init Duration: 278.56 ms
 
 - 気づき・疑問：
+
+作業はしたが何を実施したかまずは概要をしらないといけないと考えている。
 
 ## 宿題
 
